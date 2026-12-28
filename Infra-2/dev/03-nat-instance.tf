@@ -4,7 +4,7 @@ module "nat_instance" {
  
   vpc_id                                  = module.vpc.vpc_id
   # vpc_cidr                                = module.vpc.vpc_cidr
-  source_cidr                             = module.vpc.vpc_cidr
+  source_cidrs                             = module.vpc.vpc_cidr  # NAT allowing traffic from
   ami_id                                  = var.ami_id            # "ami-0ddfba243cbee3768" 
   public_key_name                         = var.public_key_name   # "us-east-1"
   instance_type                           = "t3.micro"            # var.instance_type
